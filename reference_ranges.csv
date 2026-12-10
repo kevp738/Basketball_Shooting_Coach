@@ -1,0 +1,5 @@
+measurement,min,max,source
+elbow_angle_set,70,110,Project coaching convention (about 90 degrees); not a published value. Related study: Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/
+elbow_angle_release,140,180,Martinez 1983 free-throw elbow release angle of 143-146 degrees as reported by Ferreira et al. https://ojs.ub.uni-konstanz.de/cpa/article/view/2769/2615
+extension_ratio_release,0.90,1.00,Project placeholder; fully extended arm at release is described by Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/
+lean_angle_max,0,15,Project placeholder; near-vertical torso is described by Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/

@@ -1,0 +1,29 @@
+BASKETBALL SHOOTING ANALYSIS
+
+Shooting Hand: Right
+Video: shootingright.mp4
+Frames with the shooting arm tracked: 84 of 84
+
+MECHANICS ANALYSIS
+Elbow Angle:
+- Preparation: 58.8 degrees
+- Set point: 82.8 degrees
+- Release: 170.2 degrees
+- Follow-through: 175.9 degrees
+
+Arm Extension:
+- Status: Within range
+- Observation: Within range
+
+Upper-Body Alignment:
+- Status: Within range
+- Observation: Within range
+
+COMPARISON WITH REFERENCE RANGES
+- Elbow angle at set point: 82.8 degrees (reference 70.0 to 110.0, source: Project coaching convention (about 90 degrees); not a published value. Related study: Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/)
+- Elbow angle at release: 170.2 degrees (reference 140.0 to 180.0, source: Martinez 1983 free-throw elbow release angle of 143-146 degrees as reported by Ferreira et al. https://ojs.ub.uni-konstanz.de/cpa/article/view/2769/2615)
+- Arm straightness at release (1.0 = fully straight): 1.0 (reference 0.9 to 1.0, source: Project placeholder; fully extended arm at release is described by Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/)
+- Maximum torso lean from vertical: 7.4 degrees (reference 0.0 to 15.0, source: Project placeholder; near-vertical torso is described by Cabarkapa et al. 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8822900/)
+
+OVERALL FEEDBACK
+All measured values are inside the reference ranges.
